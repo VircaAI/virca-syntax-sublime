@@ -1,0 +1,32 @@
+<!-- SYNTAX TEST "Packages/VIRCA/ActionPage.sublime-syntax" -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 WhaTap Labs -->
+{%@
+<!-- <- keyword.control.directive.actionpage -->
+       @name = demo
+<!--   ^^^^^ storage.type.annotation.actionpage -->
+<!--           ^^^^ string.unquoted.directive-value.actionpage -->
+       // a comment
+<!--   ^^^^^^^^^^^^ comment.line.double-slash.actionpage -->
+%}
+{%      let s = "x %} y"; report(1); %}
+<!-- <- keyword.control.template.actionpage -->
+<!--    ^^^ storage.type.actionbook -->
+<!--            ^^^^^^^^ string.quoted.double.actionbook -->
+<!--                      ^^^^^^ entity.name.function.actionpage -->
+# Title {%= fmt(s, "num0") %}
+<!-- <- markup.heading.markdown.actionpage -->
+<!--    ^^^ keyword.control.template.actionpage -->
+<!--        ^^^ support.function.page.actionpage -->
+     > [!WARNING] note
+<!--   ^^^^^^^^^^ keyword.other.alert.markdown.actionpage -->
+     | a | {%= table(rows) %} |
+<!-- ^ punctuation.separator.table.markdown.actionpage -->
+<!--           ^^^^^ support.function.page.actionpage -->
+Inline `{% x %}` and \{% raw
+<!--   ^^^^^^^^^ markup.inline.raw.string.markdown.actionpage -->
+<!--                 ^^^ constant.character.escape.actionpage -->
+```json
+{"x": "{% not code %}"}
+<!-- <- markup.raw.block.actionpage -->
+```

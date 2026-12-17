@@ -1,0 +1,33 @@
+// SYNTAX TEST "Packages/VIRCA/ActionBook.sublime-syntax"
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 WhaTap Labs
+/** @name = demo */
+// <- comment.block.documentation.actionbook
+//  ^^^^^ keyword.other.documentation.actionbook
+import os_basic;
+// <- keyword.other.import.actionbook
+ACTION "demo" {
+// <- keyword.control.block.actionbook
+//     ^^^^^^ string.quoted.double.actionbook
+  step "s" (lock = "k", wait = 5, timeout = 20) {
+//^^^^ keyword.control.block.actionbook
+//          ^^^^ variable.parameter.step-option.actionbook
+//                      ^^^^ variable.parameter.step-option.actionbook
+//                                ^^^^^^^ variable.parameter.step-option.actionbook
+    let t = """a \" b""";
+//  ^^^ storage.type.actionbook
+//          ^^^^ string.quoted.triple.actionbook
+//               ^^ constant.character.escape.actionbook
+    if !is_null(t) && len(t) >= 2 { ok(my_fn(t)); }
+//  ^^ keyword.control.actionbook
+//     ^ keyword.operator.logical.actionbook
+//      ^^^^^^^ support.function.builtin.actionbook
+//                           ^^ keyword.operator.comparison.actionbook
+//                              ^ constant.numeric.actionbook
+//                                  ^^ support.function.builtin.actionbook
+//                                     ^^^^^ entity.name.function.actionbook
+    book_start(1, "x"); // not a book builtin
+//  ^^^^^^^^^^ entity.name.function.actionbook
+//                      ^^^^^^^^^^^^^^^^^^^^^ comment.line.double-slash.actionbook
+  }
+}
