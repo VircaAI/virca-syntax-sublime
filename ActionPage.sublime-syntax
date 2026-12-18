@@ -1,7 +1,6 @@
 %YAML 1.2
 ---
 # SPDX-License-Identifier: Apache-2.0
-# Copyright (c) 2026 WhaTap Labs
 # VIRCA ActionPage (.page, .actdoc): Markdown + {%@ %} header, {% code %}, {%= value %}.
 # Hand port of ../virca-syntax-vscode/syntaxes/actionpage.tmLanguage.json (the single source): same scopes.
 # {% %} and {%= %} hold ActionBook (ActionBook.sublime-syntax); %} inside a string, text block or comment

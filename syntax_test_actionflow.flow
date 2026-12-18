@@ -1,6 +1,5 @@
 // SYNTAX TEST "Packages/VIRCA/ActionFlow.sublime-syntax"
 // SPDX-License-Identifier: Apache-2.0
-// Copyright (c) 2026 WhaTap Labs
 STEP "s" (timeout = 600) { let h = book_start(1, "b"); book_wait(h.br_exid); handoff(1); }
 // <- keyword.control.block.actionflow
 //        ^^^^^^^ variable.parameter.step-option.actionflow

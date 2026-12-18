@@ -1,6 +1,5 @@
 // SYNTAX TEST "Packages/VIRCA/ActionBook.sublime-syntax"
 // SPDX-License-Identifier: Apache-2.0
-// Copyright (c) 2026 WhaTap Labs
 /** @name = demo */
 // <- comment.block.documentation.actionbook
 //  ^^^^^ keyword.other.documentation.actionbook

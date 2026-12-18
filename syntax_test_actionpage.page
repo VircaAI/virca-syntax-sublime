@@ -1,6 +1,5 @@
 <!-- SYNTAX TEST "Packages/VIRCA/ActionPage.sublime-syntax" -->
 <!-- SPDX-License-Identifier: Apache-2.0 -->
-<!-- Copyright (c) 2026 WhaTap Labs -->
 {%@
 <!-- <- keyword.control.directive.actionpage -->
        @name = demo
